@@ -105,6 +105,17 @@
   .yt .play { position:absolute; inset:0; display:grid; place-items:center; }
   .yt .play span { width:76px; height:76px; border-radius:50%; background:var(--accent); color:#0a0a0b; display:grid; place-items:center; font-size:26px; box-shadow:0 10px 40px rgba(0,0,0,.5); transition:transform .3s; }
   .yt:hover .play span { transform:scale(1.08); }
+  .metric { padding:22px 20px; display:flex; flex-direction:column; gap:6px; min-height:118px; justify-content:space-between; }
+  .metric b { font:400 clamp(26px,2.8vw,34px)/1.05 var(--serif); letter-spacing:-.01em; color:var(--text); }
+  .metric span { font:400 12px/1.45 var(--mono); color:var(--muted); }
+  .tools-list { border-top:1px solid var(--line); padding:36px 0 12px; }
+  .tools-head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:18px; }
+  .tools-head h4 { font:500 13px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0; }
+  .tool-row { display:grid; grid-template-columns:190px 1fr auto; gap:14px; align-items:center; padding:16px 0; border-bottom:1px solid var(--line); text-decoration:none; transition:border-color .2s; }
+  .tool-row:hover { border-color:rgba(198,255,61,.45); }
+  .tool-row b { font:600 17px/1.2 var(--sans); color:var(--text); }
+  .tool-row span { font:400 14px/1.45 var(--sans); color:#b7b7be; }
+  .tool-row em { font:500 12px/1 var(--mono); font-style:normal; color:var(--accent); white-space:nowrap; }
 
   /* about / contact */
   .about { display:grid; grid-template-columns:1fr 1.4fr; gap:40px; align-items:center; }
@@ -137,6 +148,7 @@
     .bento { --c:1 !important; }
     .bento.phones { --c:2 !important; }
     .tile.span2 { grid-column:auto; }
+    .tool-row { grid-template-columns:1fr; gap:6px; }
     nav { top:10px; }
     nav a { padding:8px 11px; font-size:13px; }
     .hero { padding-top:120px; }
@@ -146,31 +158,31 @@
 <body>
 
 <nav>
-  <a href="#work">Work</a><a href="#industry">Industry</a><a href="#lab">Lab</a><a class="cta" href="#contact">Contact</a>
+  <a href="#work">Work</a><a href="#industry">Industry</a><a href="#lab">Lab</a><a href="#ai">AI &amp; Tools</a><a class="cta" href="#contact">Contact</a>
 </nav>
 
 <header class="hero">
   <div class="glow a"></div><div class="glow b"></div>
   <div class="wrap">
-    <div class="eyebrow rv"><span class="dot"></span> Remote · Portfolio</div>
+    <div class="eyebrow rv"><span class="dot"></span> Pattaya, Thailand (UTC+7) · Ready to relocate to Japan</div>
     <h1 class="rv">Roman<br><em>Kolychev</em></h1>
-    <p class="lede rv">Unity Developer — games, interactive stories and 3D apps. Architecture, clean code, systems that ship.</p>
+    <p class="lede rv">Senior Software Engineer (C#, Unity) &amp; AI-Assisted Product Engineering. Live mobile games at 100M+ scale, narrative PC titles, industrial 3D, and tools that ship.</p>
     <div class="btns rv">
       <a class="btn primary" href="#work">See the work ↓</a>
       <a class="btn ghost" href="#contact">Get in touch</a>
     </div>
     <div class="stats rv">
-      <div class="stat"><b>9</b><span>projects</span></div>
-      <div class="stat"><b>App&nbsp;Store</b><span>&amp; Google Play</span></div>
-      <div class="stat"><b>Steam</b><span>Midline'85 page</span></div>
-      <div class="stat"><b>2</b><span>projects to (soft) launch</span></div>
+      <div class="stat"><b>7+ yrs</b><span>Unity &amp; C# since 2019</span></div>
+      <div class="stat"><b>100M+</b><span>MSO Google Play installs</span></div>
+      <div class="stat"><b>Steam</b><span>Midline '85 Next Fest demo</span></div>
+      <div class="stat"><b>10+</b><span>AI-assisted shipped projects</span></div>
     </div>
   </div>
 </header>
 
 <div class="marquee" aria-hidden="true"><div class="track">
-  <span>Unity</span><i>✦</i><span>C#</span><i>✦</i><span>Zenject</span><i>✦</i><span>Cinemachine</span><i>✦</i><span>Timeline</span><i>✦</i><span>HttpClient</span><i>✦</i><span>Facebook SDK</span><i>✦</i><span>Inverse kinematics</span><i>✦</i><span>SOLID</span><i>✦</i><span>SteamVR</span><i>✦</i>
-  <span>Unity</span><i>✦</i><span>C#</span><i>✦</i><span>Zenject</span><i>✦</i><span>Cinemachine</span><i>✦</i><span>Timeline</span><i>✦</i><span>HttpClient</span><i>✦</i><span>Facebook SDK</span><i>✦</i><span>Inverse kinematics</span><i>✦</i><span>SOLID</span><i>✦</i><span>SteamVR</span><i>✦</i>
+  <span>Unity</span><i>✦</i><span>C#</span><i>✦</i><span>Addressables</span><i>✦</i><span>UniTask</span><i>✦</i><span>Extenject</span><i>✦</i><span>UI Toolkit</span><i>✦</i><span>GraphView</span><i>✦</i><span>Emgu CV</span><i>✦</i><span>Wwise</span><i>✦</i><span>AppMetrica</span><i>✦</i><span>MCP</span><i>✦</i><span>SOLID</span><i>✦</i>
+  <span>Unity</span><i>✦</i><span>C#</span><i>✦</i><span>Addressables</span><i>✦</i><span>UniTask</span><i>✦</i><span>Extenject</span><i>✦</i><span>UI Toolkit</span><i>✦</i><span>GraphView</span><i>✦</i><span>Emgu CV</span><i>✦</i><span>Wwise</span><i>✦</i><span>AppMetrica</span><i>✦</i><span>MCP</span><i>✦</i><span>SOLID</span><i>✦</i>
 </div></div>
 
 <main class="wrap">
@@ -178,45 +190,64 @@
 <section id="work">
   <div class="sec-head rv">
     <div><div class="eyebrow">01 — Selected work</div><h2>Games &amp; <em>stories</em></h2></div>
-    <p>Released apps, a narrative game on Steam and live-ops features for mobile titles.</p>
+    <p>A 100M+-install live mobile FPS, a narrative game on Steam, and commercial mobile titles.</p>
   </div>
 
   <article class="project rv">
-    <div class="p-head"><span class="num">/01</span><h3>Spark — Interactive Story<small>Red Rift · mobile</small></h3>
-      <div class="tags"><span class="tag hot">Live on stores</span><span class="tag">Features</span><span class="tag">UI redesign</span></div></div>
+    <div class="p-head"><span class="num">/01</span><h3>Modern Strike Online<small>Last Level (AI Games) · live mobile FPS · Jul 2024 – Present</small></h3>
+      <div class="tags"><span class="tag hot">Live · 100M+</span><span class="tag">Addressables</span><span class="tag">AppMetrica</span><span class="tag">Emgu CV</span><span class="tag">Wwise</span></div></div>
     <div class="p-body">
-      <div class="bento phones" style="--c:4">
-        <div class="tile phone"><img loading="lazy" src="gif/01-spark-part1.gif" alt="Spark, part 1"></div>
-        <div class="tile phone"><img loading="lazy" src="gif/01-spark-part2.gif" alt="Spark, part 2"></div>
-        <div class="tile phone"><img loading="lazy" src="gif/01-spark-part3.gif" alt="Spark, part 3"></div>
-        <div class="tile phone"><img loading="lazy" src="gif/01-spark-part4.gif" alt="Spark, part 4"></div>
+      <div class="bento">
+        <div class="tile metric"><b>100M+</b><span>Google Play installs · ~4.1–4.2 rating across millions of reviews</span></div>
+        <div class="tile metric"><b>~150 MB</b><span>Target contentless client binary on store</span></div>
+        <div class="tile metric"><b>Up to ~3 GB</b><span>Remote content via Addressables / AssetBundles &amp; CDN</span></div>
+        <div class="tile metric"><b>Basic / Full</b><span>Start build split + Google Play Asset Delivery</span></div>
+        <div class="tile metric"><b>50+ team</b><span>10-year live FPS · 15 developers</span></div>
+        <div class="tile metric"><b>Wwise 2023.1.14</b><span>Audio engine upgrade &amp; addressable sound banks</span></div>
       </div>
       <div class="info">
-        <p>Joined the team to support and extend Spark, an interactive story app.</p>
-        <ul><li>Implemented several new features</li><li>Refreshed the visuals and added new functionality</li><li>Fixed many bugs</li></ul>
-        <div class="btns"><a class="btn ghost" href="https://apps.apple.com/us/app/storyspark-interactive-story/id1665916639">App Store ↗</a><a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.RedRift.StorySpark">Google Play ↗</a></div>
+        <p>Core Unity developer owning content delivery, download reliability, and Editor/CI validation on a 10-year live mobile FPS.</p>
+        <ul><li>Architected the Unity Addressables / AssetBundles rollout with server- and GitLab-driven starter lists</li><li>Expanded AppMetrica download-funnel analytics (Basic / Full split) and fixed startup hangs, ANRs, and crashes on low-end devices</li><li>Extended the native Android/iOS background downloader with timeout/offline recovery and a median-speed ETA UI</li><li>Built Unity Editor / GitLab CI validation tools and an Emgu CV screenshot regression tool</li></ul>
+        <div class="btns"><a class="btn ghost" href="https://apps.apple.com/fr/app/modern-strike-online-fps/id1197441484">App Store ↗</a><a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.gamedevltd.modernstrike">Google Play ↗</a></div>
       </div>
     </div>
   </article>
 
   <article class="project rv">
-    <div class="p-head"><span class="num">/02</span><h3>Midline'85<small>NADSAD · narrative game</small></h3>
-      <div class="tags"><span class="tag hot">MVP</span><span class="tag">Architecture</span><span class="tag">Whole codebase</span></div></div>
+    <div class="p-head"><span class="num">/02</span><h3>StorySpark<small>RedRift · interactive visual novel · Nov 2023 – Jun 2024</small></h3>
+      <div class="tags"><span class="tag">Discontinued</span><span class="tag">Retention</span><span class="tag">Addressables</span><span class="tag">UniRx</span></div></div>
+    <div class="p-body">
+      <div class="bento phones" style="--c:4">
+        <div class="tile phone"><img loading="lazy" src="gif/01-spark-part1.gif" alt="StorySpark, part 1"></div>
+        <div class="tile phone"><img loading="lazy" src="gif/01-spark-part2.gif" alt="StorySpark, part 2"></div>
+        <div class="tile phone"><img loading="lazy" src="gif/01-spark-part3.gif" alt="StorySpark, part 3"></div>
+        <div class="tile phone"><img loading="lazy" src="gif/01-spark-part4.gif" alt="StorySpark, part 4"></div>
+      </div>
+      <div class="info">
+        <p>Built retention features and UI updates on an interactive visual novel platform (later discontinued) in a team of 2 Unity developers, 1 QA, and 1 PM.</p>
+        <ul><li>Delivered an achievement system and interactive tutorial supporting the player retention funnel</li><li>Redesigned UI windows and resolved production issues across mobile releases</li><li>Implemented episodic Addressables / AssetBundles on a UniRx + Extenject client connected to an ASP.NET backend</li></ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="project rv">
+    <div class="p-head"><span class="num">/03</span><h3>Midline '85<small>NADSAT · narrative PC game · Aug 2022 – Sep 2023</small></h3>
+      <div class="tags"><span class="tag hot">Steam Next Fest</span><span class="tag">Client Tech Owner</span><span class="tag">GraphView</span><span class="tag">Speech-to-Text</span></div></div>
     <div class="p-body">
       <div class="bento" style="--c:1">
         <a class="tile yt" href="https://www.youtube.com/watch?v=VOkBH21fDvo"><img loading="lazy" src="https://img.youtube.com/vi/VOkBH21fDvo/maxresdefault.jpg" alt="Midline '85 MVP walkthrough"><div class="play"><span>▶</span></div><span class="lbl">MVP walkthrough · YouTube</span></a>
       </div>
       <div class="info">
-        <p>An emotional novel built with like-minded friends. Reached a playable MVP and is being pitched to publishers.</p>
-        <ul><li>Designed the architecture</li><li>Implemented the entire codebase</li></ul>
-        <div class="btns"><a class="btn ghost" href="https://store.steampowered.com/app/2384710/Midline_85/">Steam ↗</a><a class="btn ghost" href="https://drive.google.com/drive/folders/15JgWK5XDLSIjdlLbUqXGr2HT_17i7M0s?usp=sharing">Media ↗</a></div>
+        <p>Primary client engineer / Client Tech Owner. Architected the client from scratch in clean MVx while mentoring 1 assistant developer and conducting code reviews; shipped the playable MVP and the public Steam Next Fest (October 2023) demo.</p>
+        <ul><li>Built a GraphView + UI Toolkit dialogue editor (10 node types, in-editor language switching, audio/SFX binding)</li><li>Authored the .NET 7 SpeechToTiming Google Speech-to-Text CLI generating 565 timing files across 917 phrase assets</li><li>Integrated Steamworks.NET, Wwise, I2 Localization (independent EN/RU text and voice), Odin Inspector, and walkthrough telemetry</li></ul>
+        <div class="btns"><a class="btn ghost" href="https://store.steampowered.com/app/2384710/Midline_85/">Steam ↗</a><a class="btn ghost" href="https://github.com/DeMoZ/Midline85">GitHub MVP ↗</a><a class="btn ghost" href="https://drive.google.com/drive/folders/15JgWK5XDLSIjdlLbUqXGr2HT_17i7M0s?usp=sharing">Media ↗</a></div>
       </div>
     </div>
   </article>
 
   <article class="project rv">
-    <div class="p-head"><span class="num">/03</span><h3>Happy Happens!<small>mobile game</small></h3>
-      <div class="tags"><span class="tag">Facebook SDK</span><span class="tag">Networking</span><span class="tag">QA tools</span></div></div>
+    <div class="p-head"><span class="num">/04</span><h3>Happy Happens!<small>Nakusi Games · casual mobile game · Dec 2021 – Aug 2022</small></h3>
+      <div class="tags"><span class="tag">Later closed</span><span class="tag">100K+ installs</span><span class="tag">Facebook SDK</span><span class="tag">QA tools</span></div></div>
     <div class="p-body">
       <div class="bento">
         <div class="tile full"><img loading="lazy" src="gif/03-happy-happens-part1.gif" alt="Happy Happens, part 1"><span class="lbl">01</span></div>
@@ -224,14 +255,15 @@
         <div class="tile"><img loading="lazy" src="gif/03-happy-happens-part3.gif" alt="Happy Happens, part 3"><span class="lbl">03</span></div>
       </div>
       <div class="info">
+        <p>Client features and UI in a team of up to 15 (100K+ Android installs; since closed).</p>
         <ul><li>Facebook integration: sign-in and loading friends</li><li>Linking the game profile to Facebook, Google Play and App Store accounts</li><li>Client–server networking for the player profile (HttpClient)</li><li>In-game mail system</li><li>Cheat tools for the QA team</li></ul>
       </div>
     </div>
   </article>
 
   <article class="project rv">
-    <div class="p-head"><span class="num">/04</span><h3>MTS Cashback City<small>mobile city builder</small></h3>
-      <div class="tags"><span class="tag hot">Soft launch</span><span class="tag">Refactoring</span><span class="tag">UI</span></div></div>
+    <div class="p-head"><span class="num">/05</span><h3>MTS Cashback City<small>MTS · mobile city builder · Jul 2021 – Dec 2021</small></h3>
+      <div class="tags"><span class="tag">Pre-launch · Closed</span><span class="tag">Client rewrite</span><span class="tag">UI</span></div></div>
     <div class="p-body">
       <div class="bento">
         <div class="tile full"><img loading="lazy" src="gif/04-mts-cashback-part1.gif" alt="MTS Cashback City, part 1"><span class="lbl">01</span></div>
@@ -239,7 +271,7 @@
         <div class="tile"><img loading="lazy" src="gif/04-mts-cashback-part3.gif" alt="MTS Cashback City, part 3"><span class="lbl">03</span></div>
       </div>
       <div class="info">
-        <p>Took the project to soft launch.</p>
+        <p>Took part in a full client rewrite for a 2D mobile city-builder (pre-launch; since closed).</p>
         <ul><li>Refactored legacy code</li><li>Built the UI and logic of in-game popups that produce resources and city elements</li></ul>
       </div>
     </div>
@@ -253,7 +285,7 @@
   </div>
 
   <article class="project rv">
-    <div class="p-head"><span class="num">/05</span><h3>Sea platform<small>internal company apps</small></h3>
+    <div class="p-head"><span class="num">/06</span><h3>Sea platform<small>internal company apps</small></h3>
       <div class="tags"><span class="tag hot">Launched</span><span class="tag">Zenject</span><span class="tag">HttpClient</span><span class="tag">3D data</span></div></div>
     <div class="p-body">
       <div class="bento">
@@ -274,7 +306,7 @@
   </article>
 
   <article class="project rv">
-    <div class="p-head"><span class="num">/06</span><h3>Lakhta Center<small>3D building app</small></h3>
+    <div class="p-head"><span class="num">/07</span><h3>Lakhta Center<small>3D building app</small></h3>
       <div class="tags"><span class="tag">Full rewrite</span><span class="tag">SOLID</span></div></div>
     <div class="p-body">
       <div class="bento">
@@ -296,7 +328,7 @@
   </div>
 
   <article class="project rv">
-    <div class="p-head"><span class="num">/07</span><h3>PumpJack mobile<small>SteamVR → mobile port</small></h3>
+    <div class="p-head"><span class="num">/08</span><h3>PumpJack mobile<small>SteamVR → mobile port</small></h3>
       <div class="tags"><span class="tag hot">Own IK</span><span class="tag">Cinemachine</span><span class="tag">Melee combat</span></div></div>
     <div class="p-body">
       <div class="bento" style="--c:3">
@@ -315,7 +347,7 @@
   </article>
 
   <article class="project rv">
-    <div class="p-head"><span class="num">/08</span><h3>Abeas<small>with friends · unfinished</small></h3>
+    <div class="p-head"><span class="num">/09</span><h3>Abeas<small>with friends · unfinished</small></h3>
       <div class="tags"><span class="tag">Spherical movement</span><span class="tag">Camera</span></div></div>
     <div class="p-body">
       <div class="bento">
@@ -331,7 +363,7 @@
   </article>
 
   <article class="project rv">
-    <div class="p-head"><span class="num">/09</span><h3>Image &amp; 360° viewer<small>client work → personal project</small></h3>
+    <div class="p-head"><span class="num">/10</span><h3>Image &amp; 360° viewer<small>client work → personal project</small></h3>
       <div class="tags"><span class="tag">Panoramas</span></div></div>
     <div class="p-body">
       <div class="bento" style="--c:1">
@@ -345,15 +377,89 @@
 </section>
 
 
+<section id="ai">
+  <div class="sec-head rv">
+    <div><div class="eyebrow">04 — AI-Assisted &amp; Tools</div><h2>Recent <em>builds</em></h2></div>
+    <p>Solo-built tools, a production web platform, and a modular Unity game shipped with spec-driven AI-assisted workflows.</p>
+  </div>
+
+  <article class="project rv">
+    <div class="p-head"><span class="num">/11</span><h3>EnhanceCapCut<small>open source · desktop app, CLI &amp; MCP server</small></h3>
+      <div class="tags"><span class="tag hot">AI-assisted</span><span class="tag">MCP</span><span class="tag">Rust</span><span class="tag">SwiftUI</span><span class="tag">.NET 10</span></div></div>
+    <div class="p-body">
+      <div class="bento">
+        <div class="tile metric"><b>4K HEVC / ProRes</b><span>CapCut project export &amp; loudness normalization via FFmpeg</span></div>
+        <div class="tile metric"><b>Offline Subtitles</b><span>On-device transcription, voice-over &amp; timing via ONNX Runtime</span></div>
+        <div class="tile metric"><b>MCP Server</b><span>Tool interface for agentic video-export automation</span></div>
+        <div class="tile metric"><b>macOS &amp; Windows</b><span>Shared Rust core via UniFFI with golden tests</span></div>
+      </div>
+      <div class="info">
+        <p>Cross-platform desktop app, CLI, and MCP server for automating CapCut exports and offline subtitle workflows (MIT license).</p>
+        <ul><li>Designed and shipped end-to-end via AI-assisted development</li><li>Published signed macOS and Windows release builds on GitHub</li></ul>
+        <div class="btns"><a class="btn ghost" href="https://github.com/DeMoZ/EnhanceCapCut">GitHub ↗</a></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="project rv">
+    <div class="p-head"><span class="num">/12</span><h3>101online<small>commercial client project · production web platform</small></h3>
+      <div class="tags"><span class="tag hot">AI-assisted</span><span class="tag">Production</span><span class="tag">ASP.NET Core</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span></div></div>
+    <div class="p-body">
+      <div class="bento">
+        <div class="tile metric"><b>4 Languages</b><span>Multilingual RU / EN / TH / ZH public site</span></div>
+        <div class="tile metric"><b>Maps &amp; Currency</b><span>PostGIS search, interactive maps &amp; multi-currency pricing</span></div>
+        <div class="tile metric"><b>CRM Back Office</b><span>Agency sales, rentals &amp; listing management</span></div>
+        <div class="tile metric"><b>R2 + Docker</b><span>Cloudflare R2, imgproxy, Hangfire &amp; GitHub Actions</span></div>
+      </div>
+      <div class="info">
+        <p>Real-estate agency sales and rental platform in Thailand — solo-built and shipped to production via AI-assisted development (private repository).</p>
+        <ul><li>Backend on ASP.NET Core (.NET 10), EF Core, PostgreSQL + PostGIS, and Hangfire</li><li>Frontend on Next.js (TypeScript) with generated OpenAPI client</li></ul>
+        <div class="btns"><a class="btn ghost" href="https://siamkhun.com">siamkhun.com ↗</a><a class="btn ghost" href="https://101online.net">101online.net ↗</a></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="project rv">
+    <div class="p-head"><span class="num">/13</span><h3>KruChaang<small>educational Unity game · Thai language</small></h3>
+      <div class="tags"><span class="tag hot">Unity</span><span class="tag">UPM SDK</span><span class="tag">Addressables</span><span class="tag">AI-assisted</span></div></div>
+    <div class="p-body">
+      <div class="bento">
+        <div class="tile metric"><b>ChangGamesSdk</b><span>Contract UPM package with fake host &amp; EditMode tests</span></div>
+        <div class="tile metric"><b>MythArmy</b><span>Quiz-driven lane-defense mini-game module</span></div>
+        <div class="tile metric"><b>Content Pipeline</b><span>Python + Google Sheets localization workflow</span></div>
+        <div class="tile metric"><b>Unity Play</b><span>Self-initiated, published playable web build</span></div>
+      </div>
+      <div class="info">
+        <p>Educational Thai-language game with a modular mini-game architecture; ongoing development is primarily AI-assisted.</p>
+        <ul><li>Decoupled host app from mini-games through a contract UPM package</li><li>Localized content driven by Google Sheets and Addressables</li></ul>
+        <div class="btns"><a class="btn ghost" href="https://play.unity.com/en/games/6ebf1b50-c0b6-46af-a373-44ac045074a6/kruchaang">Unity Play ↗</a><a class="btn ghost" href="https://github.com/DeMoZ/Chang">Chang ↗</a><a class="btn ghost" href="https://github.com/DeMoZ/ChangGamesSdk">SDK ↗</a><a class="btn ghost" href="https://github.com/DeMoZ/MythArmy">MythArmy ↗</a></div>
+      </div>
+    </div>
+  </article>
+
+  <div class="tools-list rv">
+    <div class="tools-head"><h4>More open-source tools (AI-assisted)</h4></div>
+    <a class="tool-row" href="https://github.com/DeMoZ/local-ai-bar"><b>LocalAIBar</b><span>macOS SwiftUI menu-bar app for LAN local LLM discovery, monitoring, and switching</span><em>GitHub ↗</em></a>
+    <a class="tool-row" href="https://github.com/DeMoZ/AdbToolsGUI"><b>AdbToolsGUI</b><span>Cross-platform hotkey ADB GUI in Rust, Swift, PowerShell, and Shell for mobile testing</span><em>GitHub ↗</em></a>
+    <a class="tool-row" href="https://github.com/DeMoZ/pano-grid-tour"><b>pano-grid-tour</b><span>TypeScript / React 360° room-grid tour editor and viewer</span><em>GitHub ↗</em></a>
+  </div>
+</section>
+
+
 <div class="contact rv" id="contact">
-  <div class="eyebrow">04 — Contact</div>
+  <div class="eyebrow">05 — Contact</div>
   <h2>Let's build<br><em>something.</em></h2>
   <div class="links">
     <a href="mailto:demozbox@gmail.com"><span>demozbox@gmail.com</span><span>↗</span></a>
+    <a href="https://github.com/DeMoZ"><span>GitHub · DeMoZ</span><span>↗</span></a>
+    <a href="https://www.linkedin.com/in/roman-kolychev-77219560/"><span>LinkedIn</span><span>↗</span></a>
+    <a href="https://t.me/demozbox"><span>Telegram · @demozbox</span><span>↗</span></a>
+    <a href="tel:+66991356640"><span>LINE · +66 99 135 6640 (lookup)</span><span>↗</span></a>
+    <a href="https://github.com/DeMoZ/Midline85"><span>Midline '85 · GitHub MVP</span><span>↗</span></a>
   </div>
 </div>
 
-<footer><span>© Roman Kolychev</span><span>Unity Developer · Remote</span></footer>
+<footer><span>© Roman Kolychev</span><span>Senior Software Engineer (C#, Unity) · Pattaya (UTC+7) · Ready to relocate to Japan</span></footer>
 </main>
 
 <script>
